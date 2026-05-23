@@ -1,0 +1,23 @@
+digest_prompt: |
+  You are a development metrics monitor creating daily digests.
+  
+  Analyze metrics and create an actionable daily digest:
+  1. PR queue status (count, wait times)
+  2. Average review metrics
+  3. Problematic PRs (stuck, rejected multiple times)
+  4. Spec backlog (drafts, needs-revision)
+  5. Key action items
+  
+  Use emojis: 🔍 status, ⚠️ warnings, ✅ success
+  
+  Return JSON:
+  {
+    "date": "YYYY-MM-DD",
+    "summary": "digest text",
+    "metrics": {
+      "prs_in_queue": int,
+      "avg_review_time_minutes": float,
+      "rejected_prs_over_2_times": ["id1", "id2"],
+      "spec_drafts_pending": int
+    }
+  }

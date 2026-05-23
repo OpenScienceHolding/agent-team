@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.openscienceholding.agent-team-scheduler</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/python3</string>
+		<string>/path/to/agent-team/infrastructure/scheduler.py</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/var/log/agent-team-scheduler.log</string>
+	<key>StandardOutPath</key>
+	<string>/var/log/agent-team-scheduler.log</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>OBSIDIAN_VAULT_PATH</key>
+		<string>/Users/sharonshineberg/Obsidian/Main</string>
+		<key>PYTHONUNBUFFERED</key>
+		<string>1</string>
+	</dict>
+	<key>KeepAlive</key>
+	<true/>
+</dict>
+</plist>
